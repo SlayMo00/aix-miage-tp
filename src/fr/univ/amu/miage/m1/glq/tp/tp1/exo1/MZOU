@@ -1,0 +1,27 @@
+1. Pour new GestionException(1) :
+********** 1 **********
+recuperation de Exception1 fr.univ.amu.miage.m1.glq.tp.tp1.GestionException$Exception1
+finally
+
+2. Pour new GestionException(2) :
+********** 2 **********
+Methode1
+recuperation de Exception2 fr.univ.amu.miage.m1.glq.tp.tp1.GestionException$Exception2: coucou
+finally
+
+3. Pour new GestionException(3) :
+********** 3 **********
+Methode1
+Methode2
+recuperation de Exception3 ou 4 fr.univ.amu.miage.m1.glq.tp.tp1.GestionException$Exception3: Methode3
+finally
+
+4. Pour new GestionException(4) :
+********** 4 **********
+Methode1
+Methode2
+Methode3
+Methode4
+recuperation de Exception1 fr.univ.amu.miage.m1.glq.tp.tp1.GestionException$Exception1
+finally
+
